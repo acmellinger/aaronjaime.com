@@ -6,3 +6,8 @@ onlyBuiltDependencies:
   - esbuild
   - sharp
   - workerd
+overrides:
+  # svgo@4.1.0 (via astro) pins vulnerable css-what@7 / css-select@6 → domutils@3
+  css-select: ^7.0.0
+  css-what: ^8.1.0
+  domutils: ^4.1.0
